@@ -8,7 +8,7 @@ it. That is wrong twice over, and both mistakes are common enough to see on real
 One file, no dependencies, works in Node and the browser.
 
 ```js
-const csp = require('csp-grade');
+const csp = require('./csp-grade');
 
 csp.grade("script-src 'nonce-r4nd0m' 'unsafe-inline'");
 // {
